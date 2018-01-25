@@ -111,7 +111,7 @@ Remember to replace "nird_username" with your username at NIRD and also use your
 
     # set up a little executable script that will create the command "mount_nird" to mount nird as the 
     # folder $HOME/nird.
-    printf '#!/bin/bash\nmkdir $HOME/nird\nchown $USER $HOME/nird\nsshfs nird_username@login.nird.sigma2.no:/projects/NS9048K/NORSTORE_OSL_DISK/NS9048K $HOME/nird' >> ~/.local/bin/mount_nird
+    printf '#!/bin/bash\nmkdir $HOME/nird\nchown $USER $HOME/nird\nsshfs -o defer_permissions nird_username@login.nird.sigma2.no:/projects/NS9048K/NORSTORE_OSL_DISK/NS9048K $HOME/nird' >> ~/.local/bin/mount_nird
     chmod +x ~/.local/bin/mount_nird
 
     # to unmount nird, simply type:
