@@ -45,8 +45,7 @@ chmod 500 .ssh
 # logout ...
 ```
 ##  Windows
-(to be added)
-
+See below
 -----------------------------
 
 
