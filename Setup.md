@@ -1,6 +1,6 @@
 The following steps need to be performed to set up Expipe in CINPLA:
 
-- [Setup Norstore](CINPLA_setup_Norstore)
+- Setup Norstore / NIRD
 - [Install Anaconda](https://www.continuum.io/downloads)
 - Open a terminal with Anaconda
 - [Install expipe-dev](https://github.com/CINPLA/expipe-dev)
