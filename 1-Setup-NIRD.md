@@ -63,16 +63,17 @@ install dokan 0.7.4 https://github.com/dokan-dev/dokany/releases/tag/v0.7.4
 
 install sshfs 1.5.12.8 https://github.com/Foreveryone-cz/win-sshfs/releases/tag/1.5.12.8
  - open WinSshFS.exe
- - velg Virtual drive X:
  - press Add
- - on the left side you can now fill in information
- - Drive name: norstore
- - Host: login.nird.sigma2.no
- - Port: 22
- - Username: username
- - Password: password
- - /projects/NS9048K/
+- Drive name: NIRD
+- Host: login.nird.sigma2.no
+- Port: 22
+- Username: username - NIRD username = UiO username (?)
+- Password: password
  - Drive letter: W:
+- velg Virtual drive X:
+ - /projects/NS9048K/
+ - on the left side you can now fill in information
+ 
  - Mount at login: choose for your self
  - Mount FOlder: leave blank
  - Proxy Type: None
