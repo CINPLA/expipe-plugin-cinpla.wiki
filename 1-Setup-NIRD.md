@@ -44,15 +44,12 @@ chmod 400 .ssh/authorized_keys
 chmod 500 .ssh 
 # logout ...
 ```
-##  Windows
-See below
+
 -----------------------------
 
 
 # Mounting the disk
-
-## Mounting on Windows
-
+## Windows
 ### Short version 
 Install ssh windows tools and use the disk letter: W
 https://github.com/dimov-cz/win-sshfs/releases
