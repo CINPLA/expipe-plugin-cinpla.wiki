@@ -1,12 +1,12 @@
 Pre-requisites
 --------------------
-* You have created a project and know the ACTION-ID (use expipe-browser to find it).
+* You have created a project and know the ACTION-ID (subject-date-session, e.g. 1793-220618-01). 
+use expipe-browser to find it ?
 * If it is your first anaconda/expipe session of the day, Open Anaconda prompt::
 
-  $ activate expipe
+  $ activate phy
 
 Make sure you are on your desired project environment in expipe::
-Why is this important - why not just start jupyter notebook ?
 
   $ expipe env status
 
