@@ -55,7 +55,7 @@ This will print a link: open the link and follow the instructions to login with 
 
 ## Run expipe-plugin-cinpla notebook
 
-You can download the `notebooks/expipe-cinpla-plugin-demo.ipynb` and copy it in your educloud home folder. This is the main entry point to:
+You can download the [`notebooks/expipe-cinpla-plugin-demo.ipynb`](https://github.com/CINPLA/expipe-plugin-cinpla/blob/dev/notebooks/expipe-plugin-cinpla-demo.ipynb) and copy it in your educloud home folder. This is the main entry point to:
 
 1. Convert old exdir-based projects to new NWB-based projects
 
@@ -64,5 +64,5 @@ You can download the `notebooks/expipe-cinpla-plugin-demo.ipynb` and copy it in 
 Upon opening the notebook, you will be prompted for a kernel to use. Choose the `cinpla` kernel, which has everything pre-installed.
 
 For registering new actions (or converting old projects) you will need a probe JSON file. 
-You can find one for 2 headstages wiht 4 tetrodes each with the Open Ephys channel map in the `probes/` folder of the repo (`tetrode_32_openephys.json` file). Copy thaat file in your EduCloud home folder for convenience.
+You can find one for 2 headstages wiht 4 tetrodes each with the Open Ephys channel map in the `probes/` folder of the repo ([`tetrode_32_openephys.json`](https://github.com/CINPLA/expipe-plugin-cinpla/blob/dev/probes/tetrode_32_openephys.json)). Copy thaat file in your EduCloud home folder for convenience.
  
