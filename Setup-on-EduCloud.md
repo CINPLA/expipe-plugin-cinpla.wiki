@@ -5,7 +5,7 @@ The `expipe-plugin-cinpla` package is designed to run on the EduCloud computing 
 
 Go to ondemand.educloud.no and create a new `Jupyter (BETA)` instance. 
 
-  * Select `JupyterLab/4.05-GCCCore-12.3.0
+  * Select `JupyterLab/4.05-GCCCore-12.3.0`
   * Choose a relatively large machine for spike sorting (e.g., "Medium"/"Large" if GPU is not required, "GPU 1x (NVIDIA RTX 3090 24GB, 24CPU, 64GB RAM)" if using Kilosort).
   * Add `MATLAB/2023a` in  `Additional modules (optional)` if you plan to run Kilosort
 
