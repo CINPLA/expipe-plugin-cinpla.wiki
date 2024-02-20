@@ -31,7 +31,9 @@ export KILOSORT2_PATH="/projects/ec109/spikesorters/Kilosort2"
 export KILOSORT2_5_PATH="/projects/ec109/spikesorters/Kilosort2.5"
 export KILOSORT3_PATH="/projects/ec109/spikesorters/Kilosort3"
 ``` 
-And press `CTRL+x` and `y` to save  the changes.
+And press `CTRL+x` and `y` to save  the changes. 
+
+The `.profile` is loaded for each session, so you might need to start another session to make the new environment available.
 
 ### Setup `sortingview`
 
