@@ -16,6 +16,15 @@ Go to ondemand.educloud.no and create a new `Jupyter (BETA)` instance.
 
 The first time you login, you should run the following commands to set the paths to the Kilosort installations and setup the cloud-based visualization. **These steps need to be run only once!**
 
+
+### Setup Kernel
+
+To use the `cinpla` kernel, you need to copy it to your user local folder:
+
+```bash
+cp -r /projects/ec109/conda-envs/ipykernels/cinpla ~/.local/share/jupyter/kernels
+```
+
 ### Set Kilosort paths
 
 Start a terminal and from your home folder create a `.profile` file and edit it:
