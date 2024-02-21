@@ -78,6 +78,8 @@ You can download the [`notebooks/expipe-cinpla-plugin-demo.ipynb`](https://githu
 
 Upon opening the notebook, you will be prompted for a kernel to use. Choose the `cinpla` kernel, which has everything pre-installed.
 
+To convert an old project, it is recommended to run a [conversion script](https://github.com/CINPLA/expipe-plugin-cinpla/blob/dev/notebooks/conversion_script.py) after activating the `cinpla` environment. 
+
 For registering new actions (or converting old projects) you will need a probe JSON file. 
 You can find one for 2 headstages wiht 4 tetrodes each with the Open Ephys channel map in the `probes/` folder of the repo ([`tetrode_32_openephys.json`](https://github.com/CINPLA/expipe-plugin-cinpla/blob/dev/probes/tetrode_32_openephys.json)). Copy that file in your EduCloud home folder for convenience.
  
