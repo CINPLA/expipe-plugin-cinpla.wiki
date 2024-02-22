@@ -83,3 +83,19 @@ To convert an old project, it is recommended to run a [conversion script](https:
 For registering new actions (or converting old projects) you will need a probe JSON file. 
 You can find one for 2 headstages wiht 4 tetrodes each with the Open Ephys channel map in the `probes/` folder of the repo ([`tetrode_32_openephys.json`](https://github.com/CINPLA/expipe-plugin-cinpla/blob/dev/probes/tetrode_32_openephys.json)). Copy that file in your EduCloud home folder for convenience.
  
+
+## Update `expipe-plugin-cinpla`
+
+To update the version of `expipe-plugin-cinpla` for the group, you can run the following commands:
+
+```bash
+# activate environment
+module --latest load Miniconda3
+conda activate /projects/ec109/conda-envs/cinpla
+
+# install the new version 
+pip install --ignore-installed --upgrade expipe-plugin-cinpla
+
+# renew access for the group
+chgrp -R ec109-member-group /projects/ec109/conda-envs/cinpla
+```
