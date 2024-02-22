@@ -93,7 +93,8 @@ To update the version of `expipe-plugin-cinpla` for the group, you can run the f
 module --latest load Miniconda3
 conda activate /projects/ec109/conda-envs/cinpla
 
-# install the new version 
+# install the new version
+pip uninstall -y expipe-plugin-cinpla
 pip install --ignore-installed --upgrade expipe-plugin-cinpla
 
 # renew access for the group
