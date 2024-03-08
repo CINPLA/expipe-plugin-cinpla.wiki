@@ -50,6 +50,13 @@ And press `CTRL+x`, then `y`, then `Enter` to save  the changes.
 
 The `.profile` is loaded for each session, so you might need to start another session to make the new environment available.
 
+In addition, you have to run these commands:
+```
+git config --global --add safe.directory /fp/projects01/ec109/spikesorters/Kilosort2
+git config --global --add safe.directory /fp/projects01/ec109/spikesorters/Kilosort2.5
+git config --global --add safe.directory /fp/projects01/ec109/spikesorters/Kilosort3
+```
+
 ### Setup `sortingview`
 
 Sortingview is the cloud-based alternative to Phy.
